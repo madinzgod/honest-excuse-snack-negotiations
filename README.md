@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/madinzgod/honest-excuse-snack-negotiations/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 
 One honest excuse for a missed deadline, written by `main.py` to
-`/output/entry.txt` (158 characters, inside the 1–280 gate). The
+`/output/entry.txt` (174 characters, inside the 1–280 gate). The
 line owns the real cause — not the work, which took an hour, but
 four days of repeatedly losing negotiations with oneself about
 starting it, to the version who wanted a snack. No traffic, no
